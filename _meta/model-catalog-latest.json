@@ -1,7 +1,13 @@
 {
-  "fetched_at": "2026-11-24T01:31:20.065650+00:00",
+  "fetched_at": "2026-12-01T04:30:41.843015+00:00",
   "source": "api.cursor.com/v1/models",
   "models": [
+    {
+      "id": "auto-smart",
+      "displayName": "Auto",
+      "aliases": [],
+      "description": ""
+    },
     {
       "id": "claude-fable-5",
       "displayName": "Claude Fable 5",
